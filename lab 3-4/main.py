@@ -1,6 +1,6 @@
-from lab_python_fp import field
-from lab_python_fp import gen_random
-from lab_python_fp import Unique
+from lab_python_fp.field import field
+from lab_python_fp.gen_random import gen_random
+from lab_python_fp.unique import Unique
 
 if __name__ == "__main__":
     # 1
@@ -34,6 +34,7 @@ if __name__ == "__main__":
     print(f"Unique(data, ignore_case=True):  {list(Unique(data_str, ignore_case=True))}")
 
     #4
+    data = [4, -30, 100, -100, 123, 1, 0, -1, -4]
     result = result_with_lambda = sorted(data, key=abs, reverse=True)
     print(result)
 
