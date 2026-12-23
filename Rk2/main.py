@@ -1,5 +1,4 @@
 class Student:
-    """Студент (сторона «много»)"""
 
     def __init__(self, id, fio, score, group_id):
         self.id = id

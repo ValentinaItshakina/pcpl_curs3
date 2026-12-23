@@ -1,6 +1,6 @@
 import unittest
 
-from Rk2.main import (
+from main import (
     Group,
     Student,
     StudentGroup,
